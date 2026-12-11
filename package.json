@@ -32,6 +32,9 @@
     "@docusaurus/types": "3.8.1",
     "typescript": "~5.6.2"
   },
+  "overrides": {
+    "websocket-driver": "0.8.3"
+  },
   "browserslist": {
     "production": [
       ">0.5%",
