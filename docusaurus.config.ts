@@ -87,7 +87,7 @@ const config: Config = {
 
   stylesheets: [
     {
-      href: 'https://cdn.jsdelivr.net/npm/katex@0.16.47/dist/katex.min.css',
+      href: 'https://cdn.jsdelivr.net/npm/katex@0.18.4/dist/katex.min.css',
       type: 'text/css',
     },
   ],
